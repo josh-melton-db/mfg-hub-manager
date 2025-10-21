@@ -1,0 +1,8 @@
+command: [
+  "python",
+  "app.py"
+]
+
+env:
+  - name: "DATABRICKS_WAREHOUSE_ID"
+    value: "572f8b35f8d1ab15"
