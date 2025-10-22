@@ -1,0 +1,75 @@
+# Application Configuration
+app:
+  title: "Logistics Hub Manager"
+  icon: "📦"
+  layout: "wide"
+  version: "1.0.0"
+  debug: true
+
+# Hub Configuration
+hub:
+  hub_id: 101
+  hub_name: "Memphis Distribution Center"
+
+# Employee Configuration
+employees:
+  hub_manager:
+    name: "Sarah Johnson"
+  logistics_coordinator:
+    name: "Victoria Chen"
+  vp_logistics_operations:
+    name: "Alexandra Rodriguez"
+
+# User Roles and Permissions
+roles:
+  logistics_coordinator:
+    can_view_shipments: true
+    can_process_shipments: true
+    can_view_capacity: true
+    can_modify_routes: false
+    can_view_schedules: true
+    can_modify_schedules: false
+    can_view_performance: false
+  hub_manager:
+    can_view_shipments: true
+    can_process_shipments: true
+    can_view_capacity: true
+    can_modify_routes: true
+    can_view_schedules: true
+    can_modify_schedules: true
+    can_view_performance: true
+    can_manage_alerts: true
+  vp_logistics_operations:
+    can_view_shipments: true
+    can_process_shipments: false
+    can_view_capacity: true
+    can_modify_routes: true
+    can_view_schedules: true
+    can_modify_schedules: true
+    can_view_performance: true
+    can_view_executive_metrics: true
+    can_view_multi_hub_data: true
+    can_view_network_analytics: true
+    can_access_strategic_insights: true
+    can_view_roi_metrics: true
+
+# Chat Interface Configuration
+chat:
+  max_tokens: 1000
+  temperature: 0.7
+  message: "How can I help with logistics today?"
+  placeholder: "e.g., What's the status of Memphis hub?"
+
+# Model Serving Configuration
+model:
+  agent_endpoint: "logistics_operations_agent"
+  max_tokens: 1000
+  temperature: 0.7
+  stop: ["\n"]
+  n: 1
+  stream: false
+
+# Database Configuration
+database:
+  mock: true  # Set to true for demo with mock data
+  connection_timeout: 30 
